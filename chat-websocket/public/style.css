@@ -1,0 +1,153 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body and wrapper */
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.chat-wrapper {
+  width: 100%;
+  max-width: 450px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.chat-wrapper h1 {
+  background-color: #4a90e2;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 1.5rem;
+}
+
+/* Name input */
+.name {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.name i {
+  font-size: 1.2rem;
+  margin-right: 10px;
+  color: #555;
+}
+
+.name input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* Messages */
+.message-container {
+  list-style: none;
+  padding: 10px 15px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message-right {
+  align-self: flex-end;
+  background-color: #dcf8c6;
+  padding: 10px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+.message-right .message span {
+  display: block;
+  font-size: 0.7rem;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Feedback */
+.message-feedback {
+  align-self: flex-start;
+}
+
+.feedback {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* Message form */
+.message-form {
+  display: flex;
+  padding: 10px 15px;
+  border-top: 1px solid #ddd;
+  background-color: #f9f9f9;
+}
+
+.message-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.v-divider {
+  width: 10px;
+}
+
+.send-button {
+  background-color: #4a90e2;
+  border: none;
+  color: #fff;
+  padding: 0 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s;
+}
+
+.send-button:hover {
+  background-color: #357ab8;
+}
+
+/* Scrollbar styling */
+.message-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.message-container::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 3px;
+}
+
+/* Responsive */
+@media screen and (max-width: 500px) {
+  .chat-wrapper {
+    max-width: 100%;
+    border-radius: 0;
+  }
+
+  .message-right {
+    max-width: 90%;
+  }
+}
